@@ -1,0 +1,12 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: cron
+      cronjob: "31 12 * * *"
+      timezone: Asia/Beirut
+    open-pull-requests-limit: 5
+    # Give a new release a week, so that a broken or hijacked one is noticed before it gets here.
+    cooldown:
+      default-days: 7
